@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sonarqube": {
+      "command": "python",
+      "args": ["-m", "debt_agent.mcp_servers.sonarqube_server"],
+      "env": {
+        "SONAR_HOST_URL": "http://localhost:9000",
+        "SONAR_TOKEN": "${SONAR_TOKEN}"
+      }
+    },
+    "appsec": {
+      "command": "python",
+      "args": ["-m", "debt_agent.mcp_servers.appsec_server"]
+    }
+  }
+}
